@@ -239,9 +239,11 @@ def test_testbed_payment_link():
 
 def test_head_to_head_benchmark():
     """Verify Head-to-Head Comparative Benchmark produces net recovery lift."""
+    import tempfile
     from benchmark import run_comparative_benchmark
     failures = [make_test_failure(case_id=f"bm-{i}", reason="insufficient_funds" if i % 2 == 0 else "card_expired") for i in range(20)]
-    bm = run_comparative_benchmark(failures, seed=42, live_testbed=False)
+    with tempfile.TemporaryDirectory() as tmpdir:
+        bm = run_comparative_benchmark(failures, seed=42, live_testbed=False, output_dir=Path(tmpdir))
     assert bm.total_cases == 20
     assert bm.treatment_violations == 0, "Treatment policy had compliance violations!"
     assert bm.control_penalty_fees_paise > 0, "Control had 0 penalty fees!"
@@ -459,9 +461,11 @@ def test_b2b_aging_cadence():
 
 def test_bootstrap_confidence_interval():
     """Verify non-parametric 95% Bootstrap Confidence Interval and p-value calculation."""
+    import tempfile
     from benchmark import run_comparative_benchmark
     failures = [make_test_failure(case_id=f"boot-{i}", reason="insufficient_funds" if i % 2 == 0 else "card_expired") for i in range(15)]
-    bm = run_comparative_benchmark(failures, seed=42, live_testbed=False)
+    with tempfile.TemporaryDirectory() as tmpdir:
+        bm = run_comparative_benchmark(failures, seed=42, live_testbed=False, output_dir=Path(tmpdir))
     assert bm.lift_ci_lower_paise <= bm.lift_ci_upper_paise, "Bootstrap CI lower bound exceeds upper bound!"
     assert 0.0 <= bm.lift_p_value <= 1.0, f"p-value out of [0, 1] range: {bm.lift_p_value}"
     assert isinstance(bm.is_statistically_significant, bool)
@@ -469,30 +473,27 @@ def test_bootstrap_confidence_interval():
 
 
 def test_hash_chain_tamper_detection():
-    """Verify SHA-256 continuous hash chain detects bit-level payload tampering via production run wiring."""
-    import json
-    from main import save_run_outputs
+    """Verify SHA-256 continuous hash chain detects bit-level payload tampering without mutating production logs."""
+    import json, tempfile
+    from benchmark import write_audit_records
     from audit_replay import verify_hash_chain
     f = make_test_failure(case_id="tamper-test")
     res = decide(f, default_payment_config(), random.Random(42))
-    batch_out = {
-        "run_id": "test_run_tamper", "executed_at": "2026-09-04T00:00:00Z",
-        "total_failures_input": 1, "successful_cases": 1, "summary": {},
-        "all_decisions": res.decisions
-    }
-    audit_path = save_run_outputs(batch_out, seed=42)
-    ok, count, msg = verify_hash_chain(audit_path)
-    assert ok is True, f"Clean log verification failed: {msg}"
-    with open(audit_path, "r") as fh:
-        lines = fh.readlines()
-    d = json.loads(lines[1])
-    d["action"] = "tampered_action"
-    lines[1] = json.dumps(d) + "\n"
-    with open(audit_path, "w") as fh:
-        fh.writelines(lines)
-    tampered_ok, err_idx, err_msg = verify_hash_chain(audit_path)
-    assert tampered_ok is False and err_idx == 1 and "Hash mismatch at record 1" in err_msg
-    return "Hash chain tamper-proofing verified via production save_run_outputs wiring: single-byte modification flagged at exact record index."
+    with tempfile.TemporaryDirectory() as tmpdir:
+        audit_path = Path(tmpdir) / "audit_log.jsonl"
+        write_audit_records(audit_path, res.decisions, run_id="test_run_tamper", mode="w")
+        ok, count, msg = verify_hash_chain(audit_path)
+        assert ok is True, f"Clean log verification failed: {msg}"
+        with open(audit_path, "r") as fh:
+            lines = fh.readlines()
+        d = json.loads(lines[1])
+        d["action"] = "tampered_action"
+        lines[1] = json.dumps(d) + "\n"
+        with open(audit_path, "w") as fh:
+            fh.writelines(lines)
+        tampered_ok, err_idx, err_msg = verify_hash_chain(audit_path)
+        assert tampered_ok is False and err_idx == 1 and "Hash mismatch at record 1" in err_msg
+    return "Hash chain tamper-proofing verified in isolated temp dir: single-byte modification flagged at exact record index."
 
 
 def test_audit_paise_reconciliation():

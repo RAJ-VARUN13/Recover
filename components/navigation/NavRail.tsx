@@ -15,6 +15,8 @@ import {
   Sun,
   Moon,
   FlaskConical,
+  FileSpreadsheet,
+  Terminal,
 } from 'lucide-react';
 import { dataStore } from '@/lib/mock-data';
 
@@ -97,11 +99,23 @@ export const NavRail: React.FC = () => {
           label: 'Active Channels',
           icon: PhoneCall,
         },
+        {
+          href: '/reconciliation',
+          label: 'Reconciliation Center',
+          icon: FileSpreadsheet,
+          badge: 'NEW',
+          badgeColor: 'blue',
+        },
       ],
     },
     {
-      title: 'Interactive Sandbox',
+      title: 'Developer & Sandbox',
       items: [
+        {
+          href: '/developer',
+          label: 'Developer Console',
+          icon: Terminal,
+        },
         {
           href: '/test-runner',
           label: 'Single Case Simulator',
@@ -126,13 +140,13 @@ export const NavRail: React.FC = () => {
             </div>
             <div>
               <div className="font-semibold text-sm tracking-tight text-text-primary flex items-center gap-1.5">
-                Razorpay
+                RecoverFlow
                 <span className="text-[10px] uppercase font-mono px-1 py-0.5 rounded-xs bg-brand-navy border border-brand-muted text-brand-default">
-                  Recovery
+                  v0.2
                 </span>
               </div>
-              <div className="text-[11px] text-text-tertiary font-mono tracking-wider uppercase">
-                Autonomous Ops Deck
+              <div className="text-[10px] text-text-tertiary font-mono tracking-wider uppercase">
+                Recovery &amp; Reliability
               </div>
             </div>
           </Link>

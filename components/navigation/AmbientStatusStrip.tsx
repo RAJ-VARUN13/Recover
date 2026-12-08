@@ -3,15 +3,17 @@
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { clsx } from 'clsx';
-import { ShieldCheck, Clock, AlertTriangle, Radio } from 'lucide-react';
+import { ShieldCheck, Clock, AlertTriangle, Radio, Server } from 'lucide-react';
 import { dataStore } from '@/lib/mock-data';
 import { SwitchHealth } from '@/lib/types';
+import { fetchBackendReadiness, BackendReadiness } from '@/lib/api-client';
 
 export const AmbientStatusStrip: React.FC = () => {
   const [switches, setSwitches] = useState<SwitchHealth[]>([]);
   const [timeString, setTimeString] = useState<string>('');
   const [isRbiActive, setIsRbiActive] = useState<boolean>(true);
   const [cbsCountdown, setCbsCountdown] = useState<string>('');
+  const [backendHealth, setBackendHealth] = useState<BackendReadiness | null>(null);
 
   useEffect(() => {
     const update = () => {
@@ -19,6 +21,14 @@ export const AmbientStatusStrip: React.FC = () => {
     };
     update();
     const unsub = dataStore.subscribe(update);
+
+    const checkBackend = () => {
+      fetchBackendReadiness()
+        .then((data) => setBackendHealth(data))
+        .catch(() => setBackendHealth(null));
+    };
+    checkBackend();
+    const healthInterval = setInterval(checkBackend, 15000);
 
     const clockInterval = setInterval(() => {
       const now = new Date();
@@ -57,6 +67,7 @@ export const AmbientStatusStrip: React.FC = () => {
     return () => {
       unsub();
       clearInterval(clockInterval);
+      clearInterval(healthInterval);
     };
   }, []);
 
@@ -99,8 +110,28 @@ export const AmbientStatusStrip: React.FC = () => {
         )}
       </Link>
 
-      {/* Right: Compliance Windows & Tabular Clock */}
+      {/* Right: Backend Readiness, Compliance Windows & Tabular Clock */}
       <div className="flex items-center gap-3">
+        {/* FastAPI Backend Readiness Pill */}
+        <div
+          className={clsx(
+            'flex items-center gap-1.5 px-2 py-0.5 rounded font-mono text-[11px] border transition-all',
+            backendHealth?.status === 'ready'
+              ? 'bg-positive-subtle border-positive-muted text-positive-default'
+              : 'bg-neutral-subtle border-neutral-muted text-text-tertiary'
+          )}
+          title={
+            backendHealth?.status === 'ready'
+              ? `FastAPI Ready · DB: ${backendHealth.database?.status} (${backendHealth.database?.detail || ''})`
+              : 'FastAPI backend offline or unreachable'
+          }
+        >
+          <Server className="w-3 h-3 shrink-0" />
+          <span className="font-semibold">
+            {backendHealth?.status === 'ready' ? 'API: READY' : 'API: OFFLINE'}
+          </span>
+        </div>
+
         {/* RBI Calling Window Token */}
         <Link
           href="/compliance"

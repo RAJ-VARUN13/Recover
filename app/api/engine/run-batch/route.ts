@@ -1,23 +1,26 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { exec } from 'child_process';
+import { execFile } from 'child_process';
 import util from 'util';
 import path from 'path';
 import fs from 'fs';
+import { resolvePythonExecutable } from '@/lib/python-runner';
 
-const execAsync = util.promisify(exec);
+const execFileAsync = util.promisify(execFile);
 
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json().catch(() => ({}));
-    const seed = body.seed || 42;
-    const mode = body.mode || 'benchmark'; // 'benchmark' or 'run'
+    const rawSeed = Number(body.seed ?? 42);
+    const seed = Number.isInteger(rawSeed) && rawSeed >= 0 && rawSeed <= 1_000_000 ? rawSeed : 42;
+    const mode = body.mode === 'run' ? 'run' : 'benchmark';
 
     const cwd = process.cwd();
-    const pythonPath = path.join(cwd, '.venv', 'bin', 'python3');
-    const command = `${pythonPath} main.py ${mode} ${seed}`;
+    const pythonPath = resolvePythonExecutable(cwd);
+    const args = ['main.py', mode, String(seed)];
+    const command = `${pythonPath} ${args.join(' ')}`;
 
     console.log(`[RunBatch] Executing: ${command} in ${cwd}`);
-    const { stdout, stderr } = await execAsync(command, { cwd, timeout: 60000 });
+    const { stdout, stderr } = await execFileAsync(pythonPath, args, { cwd, timeout: 60000 });
 
     // Read updated summary and benchmark results
     const summaryPath = path.join(cwd, 'output', 'recovery_summary.json');

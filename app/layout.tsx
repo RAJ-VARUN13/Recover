@@ -4,9 +4,9 @@ import { NavRail } from '@/components/navigation/NavRail';
 import { AmbientStatusStrip } from '@/components/navigation/AmbientStatusStrip';
 
 export const metadata: Metadata = {
-  title: 'Razorpay Autonomous AI Revenue Recovery Agent — Operations Console',
+  title: 'RecoverFlow — Intelligent Payment Recovery & Reliability Platform',
   description:
-    'Event-driven, transaction-by-transaction command deck for autonomous payment decline recovery and statutory compliance routing.',
+    'Payment failure intelligence, recovery orchestration, transaction reconciliation, compliance gating, and auditable decision-making.',
 };
 
 export default function RootLayout({

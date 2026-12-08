@@ -1,0 +1,42 @@
+name: RecoverFlow CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Run Alembic migrations
+        run: alembic upgrade head
+      - name: Run pytest suite
+        run: pytest -v
+      - name: Run offline engine suite
+        run: |
+          python test_suite.py determinism smoke stopping_rules penalty_accounting rbi_window head_to_head_benchmark suppression audit_completeness webhook_closure penalty_counter compliance_wiring dataset_tenure_schema checkout_dropoffs b2b_receivables b2b_aging_cadence bayesian_timing ptp_pipeline bootstrap_ci hash_chain_tamper audit_paise_recon iso8583_stopping degradation_engine
+
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install Node dependencies
+        run: npm install
+      - name: Type-check TypeScript
+        run: npx tsc --noEmit
+      - name: Build Next.js app
+        run: npm run build
+

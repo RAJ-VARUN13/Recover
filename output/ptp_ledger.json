@@ -50,9 +50,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T09:41:58.189291+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_6",
@@ -61,9 +61,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T09:41:58.190925+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_7",
@@ -72,9 +72,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T09:42:00.660061+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_8",
@@ -83,9 +83,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T09:58:37.823241+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_9",
@@ -94,9 +94,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T09:58:37.827597+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_10",
@@ -105,9 +105,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T09:58:38.479003+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_11",
@@ -116,9 +116,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T09:59:30.412070+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_12",
@@ -127,9 +127,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T09:59:30.415854+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_13",
@@ -138,9 +138,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T09:59:32.191163+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_14",
@@ -149,9 +149,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T09:59:50.546658+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_15",
@@ -160,9 +160,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T09:59:50.550684+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_16",
@@ -171,9 +171,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T09:59:51.950398+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_17",
@@ -182,9 +182,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:06:19.382588+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_18",
@@ -193,9 +193,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:06:19.386565+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_19",
@@ -204,9 +204,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:06:20.016547+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_20",
@@ -215,9 +215,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:15:47.767038+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_21",
@@ -226,9 +226,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:15:47.768978+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_22",
@@ -237,9 +237,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:15:49.937910+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_23",
@@ -248,9 +248,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:33:26.765070+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_24",
@@ -259,9 +259,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:33:26.767005+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_25",
@@ -270,9 +270,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:33:28.679352+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_26",
@@ -281,9 +281,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:34:22.346013+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_27",
@@ -292,9 +292,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:34:22.348163+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_28",
@@ -303,9 +303,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:34:23.891421+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_29",
@@ -314,9 +314,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:35:23.342271+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_30",
@@ -325,9 +325,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:35:23.346442+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_31",
@@ -336,9 +336,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:35:27.404033+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_32",
@@ -347,9 +347,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:35:50.967361+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_33",
@@ -358,9 +358,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:35:50.969376+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_34",
@@ -369,9 +369,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:35:52.728771+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_35",
@@ -380,9 +380,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:41:16.998738+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_36",
@@ -391,9 +391,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:41:17.001470+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_37",
@@ -402,9 +402,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:41:18.250749+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_demo-voi_38",
@@ -413,9 +413,9 @@
     "phone": "+919876543210",
     "amount_paise": 450000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:41:51.794953+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_39",
@@ -424,9 +424,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:58:30.195159+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_40",
@@ -435,9 +435,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:58:30.199217+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_41",
@@ -446,9 +446,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:58:34.349719+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_42",
@@ -457,9 +457,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:59:15.720750+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_43",
@@ -468,9 +468,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:59:15.723242+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_44",
@@ -479,9 +479,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:59:22.868250+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_45",
@@ -490,9 +490,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:59:34.042818+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_46",
@@ -501,9 +501,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:59:34.045797+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_47",
@@ -512,9 +512,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T10:59:35.411103+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-demo-0_48",
@@ -523,9 +523,9 @@
     "phone": "+919876543210",
     "amount_paise": 350000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T11:02:48.621678+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_wb_demo__49",
@@ -545,9 +545,9 @@
     "phone": "+919876543210",
     "amount_paise": 450000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T11:05:05.492265+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_51",
@@ -556,9 +556,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T11:05:36.524069+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_52",
@@ -567,9 +567,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T11:05:36.526745+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_53",
@@ -578,9 +578,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T11:05:38.327345+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_54",
@@ -589,9 +589,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T11:29:55.383504+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_55",
@@ -600,9 +600,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T11:29:55.390639+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_56",
@@ -611,9 +611,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T11:29:57.793360+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_57",
@@ -622,9 +622,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T11:36:19.422843+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_58",
@@ -633,9 +633,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T11:36:19.428207+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_59",
@@ -644,9 +644,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T11:36:21.659064+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-demo-0_60",
@@ -655,9 +655,9 @@
     "phone": "+919876543210",
     "amount_paise": 450000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T11:44:44.981386+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_ptp_01_61",
@@ -677,9 +677,9 @@
     "phone": "+919876543210",
     "amount_paise": 450000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T11:46:18.763538+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_ptp_01_63",
@@ -710,9 +710,9 @@
     "phone": "+919876543210",
     "amount_paise": 450000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T11:52:35.249239+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_66",
@@ -721,9 +721,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:27:49.884419+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_67",
@@ -732,9 +732,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:27:49.887827+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_68",
@@ -743,9 +743,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:27:51.929624+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_69",
@@ -754,9 +754,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:30:22.649251+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_70",
@@ -765,9 +765,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:30:22.652795+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_71",
@@ -776,9 +776,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:30:24.524710+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_demo-voi_72",
@@ -787,9 +787,9 @@
     "phone": "+919876543210",
     "amount_paise": 450000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:32:07.727814+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_73",
@@ -798,9 +798,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:33:07.571036+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_74",
@@ -809,9 +809,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:33:07.577473+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_75",
@@ -820,9 +820,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:33:08.612359+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_real_v_0_76",
@@ -842,9 +842,9 @@
     "phone": "Aarav Sharma",
     "amount_paise": 450000,
     "promised_date": "2026-09-12",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:41:20.449137+05:30",
-    "notes": "Committed payment via IVR"
+    "notes": "Commitment expired on 2026-09-12 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_real_v_0_78",
@@ -853,9 +853,9 @@
     "phone": "+919876543210",
     "amount_paise": 450000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:42:15.791894+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_real_v_0_79",
@@ -864,9 +864,9 @@
     "phone": "+919876543210",
     "amount_paise": 450000,
     "promised_date": "2026-09-12",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:42:15.793622+05:30",
-    "notes": "Committed payment via IVR"
+    "notes": "Commitment expired on 2026-09-12 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_real_v_0_80",
@@ -875,9 +875,9 @@
     "phone": "+919876543210",
     "amount_paise": 450000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:42:51.714017+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_real_v_1_81",
@@ -897,9 +897,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:43:00.114454+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_83",
@@ -908,9 +908,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:43:00.116912+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_84",
@@ -919,9 +919,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:43:01.145869+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_85",
@@ -930,9 +930,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:44:27.093212+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_86",
@@ -941,9 +941,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:44:27.095531+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_87",
@@ -952,9 +952,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:44:28.634148+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_88",
@@ -963,9 +963,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:59:09.695884+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_89",
@@ -974,9 +974,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:59:09.698493+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_90",
@@ -985,9 +985,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T13:59:12.358241+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_91",
@@ -996,9 +996,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T14:00:07.184947+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_92",
@@ -1007,9 +1007,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-05",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T14:00:07.187882+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-05 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_93",
@@ -1018,9 +1018,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-04T14:00:08.001749+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_94",
@@ -1029,9 +1029,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-06",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T10:38:10.987998+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-06 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_95",
@@ -1040,9 +1040,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-06",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T10:38:10.990605+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-06 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_96",
@@ -1051,9 +1051,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T10:38:18.377477+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_97",
@@ -1062,9 +1062,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-06",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T10:39:06.115677+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-06 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_98",
@@ -1073,9 +1073,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-06",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T10:39:06.118997+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-06 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_99",
@@ -1084,9 +1084,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T10:39:09.751400+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_100",
@@ -1095,9 +1095,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-06",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T11:04:21.475263+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-06 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_101",
@@ -1106,9 +1106,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-06",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T11:04:21.477760+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-06 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_102",
@@ -1117,9 +1117,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T11:04:23.104650+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_103",
@@ -1128,9 +1128,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-06",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T14:55:10.212299+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-06 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_104",
@@ -1139,9 +1139,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-06",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T14:55:10.215377+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-06 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_105",
@@ -1150,9 +1150,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T14:55:11.702202+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_106",
@@ -1161,9 +1161,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-06",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T14:56:04.359824+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-06 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_107",
@@ -1172,9 +1172,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-06",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T14:56:04.362764+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-06 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_108",
@@ -1183,9 +1183,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T14:56:05.381083+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_109",
@@ -1194,9 +1194,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-06",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T14:56:19.184960+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-06 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_110",
@@ -1205,9 +1205,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-06",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T14:56:19.188288+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-06 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_111",
@@ -1216,9 +1216,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T14:56:20.670059+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_112",
@@ -1227,9 +1227,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-06",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T14:57:17.760962+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-06 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_113",
@@ -1238,9 +1238,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-06",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T14:57:17.763978+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-06 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_114",
@@ -1249,9 +1249,9 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T14:57:18.721990+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_115",
@@ -1260,9 +1260,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-06",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T15:24:12.275313+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-06 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_v-1_116",
@@ -1271,9 +1271,9 @@
     "phone": "+919876543210",
     "amount_paise": 300000,
     "promised_date": "2026-09-06",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T15:24:12.278811+05:30",
-    "notes": "Agreed to complete payment via dispatched link."
+    "notes": "Commitment expired on 2026-09-06 without payment. Escalation triggered."
   },
   {
     "ptp_id": "ptp_c-test-p_117",
@@ -1282,8 +1282,63 @@
     "phone": "+919111222333",
     "amount_paise": 350000,
     "promised_date": "2026-09-10",
-    "status": "PENDING",
+    "status": "BROKEN",
     "created_at": "2026-09-05T15:24:18.156919+05:30",
-    "notes": "Test PTP"
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
+  },
+  {
+    "ptp_id": "ptp_v-1_118",
+    "case_id": "v-1",
+    "customer_name": "Aarav Patel",
+    "phone": "+919876543210",
+    "amount_paise": 300000,
+    "promised_date": "2026-12-09",
+    "status": "PENDING",
+    "created_at": "2026-12-08T15:08:19.158349+05:30",
+    "notes": "Agreed to complete payment via dispatched link."
+  },
+  {
+    "ptp_id": "ptp_v-1_119",
+    "case_id": "v-1",
+    "customer_name": "Aarav Patel",
+    "phone": "+919876543210",
+    "amount_paise": 300000,
+    "promised_date": "2026-12-09",
+    "status": "PENDING",
+    "created_at": "2026-12-08T15:08:19.169398+05:30",
+    "notes": "Agreed to complete payment via dispatched link."
+  },
+  {
+    "ptp_id": "ptp_c-test-p_120",
+    "case_id": "c-test-ptp-99",
+    "customer_name": "Vikram Sen",
+    "phone": "+919111222333",
+    "amount_paise": 350000,
+    "promised_date": "2026-09-10",
+    "status": "BROKEN",
+    "created_at": "2026-12-08T15:08:19.352361+05:30",
+    "notes": "Commitment expired on 2026-09-10 without payment. Escalation triggered."
+  },
+  {
+    "ptp_id": "ptp_sim-voic_121",
+    "case_id": "sim-voice-1",
+    "customer_name": "Aarav Patel",
+    "phone": "+919876543210",
+    "amount_paise": 450000,
+    "promised_date": "2026-12-09",
+    "status": "PENDING",
+    "created_at": "2026-12-08T15:25:03.854900+05:30",
+    "notes": "Agreed to complete payment via dispatched link."
+  },
+  {
+    "ptp_id": "ptp_sim-voic_122",
+    "case_id": "sim-voice-1",
+    "customer_name": "Aarav Patel",
+    "phone": "+919876543210",
+    "amount_paise": 450000,
+    "promised_date": "2026-12-09",
+    "status": "PENDING",
+    "created_at": "2026-12-08T15:56:49.218542+05:30",
+    "notes": "Agreed to complete payment via dispatched link."
   }
 ]

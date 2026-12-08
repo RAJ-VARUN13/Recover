@@ -144,7 +144,13 @@ def process_benchmark_case(idx: int, f: FailureInput, cfg, rng_c, rng_t, rzp_cli
     return (f, c_res, t_res), c_res.decisions + t_res.decisions, link
 
 
-def run_comparative_benchmark(failures: List[FailureInput], seed: int = 42, live_testbed: bool = True, sample_links_count: int = 5) -> ComparativeBenchmark:
+def run_comparative_benchmark(
+    failures: List[FailureInput],
+    seed: int = 42,
+    live_testbed: bool = True,
+    sample_links_count: int = 5,
+    output_dir: Optional[Path] = None,
+) -> ComparativeBenchmark:
     rng_c, rng_t = random.Random(seed), random.Random(seed)
     cfg, rzp = default_payment_config(), (get_client() if live_testbed else None)
     run_id = f"bm_{datetime.now().strftime('%Y%m%d_%H%M%S')}_{seed}"
@@ -157,9 +163,10 @@ def run_comparative_benchmark(failures: List[FailureInput], seed: int = 42, live
         if link:
             links.append(link)
 
-    write_audit_records(AUDIT_LOG_FILE, all_decisions, run_id, mode="w")
+    target_dir = Path(output_dir) if output_dir else OUTPUT_DIR
+    target_dir.mkdir(parents=True, exist_ok=True)
+    write_audit_records(target_dir / "audit_log.jsonl", all_decisions, run_id, mode="w")
     res = aggregate_benchmark_metrics(run_id, seed, comparisons, links)
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    with open(BENCHMARK_FILE, "w") as f:
+    with open(target_dir / "benchmark_results.json", "w") as f:
         json.dump(res.to_dict(), f, indent=2, default=str)
     return res

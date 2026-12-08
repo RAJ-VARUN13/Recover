@@ -1,12 +1,13 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { spawn } from 'child_process';
 import path from 'path';
+import { resolvePythonExecutable } from '@/lib/python-runner';
 
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
 
-    const pythonPath = path.join(process.cwd(), '.venv', 'bin', 'python3');
+    const pythonPath = resolvePythonExecutable(process.cwd());
     const scriptPath = path.join(process.cwd(), 'cli_test_runner.py');
 
     const child = spawn(pythonPath, [scriptPath], {
